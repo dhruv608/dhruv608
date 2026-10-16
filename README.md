@@ -192,9 +192,6 @@ const dhruv = {
 ## Education
 
 **Indian Institute of Technology (IIT) Patna**  
-Bachelor of Science - Computer Science & Data Analytics  
-Expected Graduation: 2027
-
 ---
 
 ## Connect With Me
