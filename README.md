@@ -33,7 +33,7 @@
 ```javascript
 const dhruv = {
     location: "Bengaluru, India",
-    education: "BSc CS & Data Analytics @ IIT Patna",
+    education: "IIT Patna",
     currentFocus: ["Full Stack Development", "System Design", "DSA"],
     learning: ["Backend Architecture", "Microservices", "Cloud Computing"],
     interests: ["Web Development", "Problem Solving", "Automation"],
