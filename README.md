@@ -1,13 +1,12 @@
-<h1 align="center">Hi, I'm Dhruv Narang 👋</h1>
+<h1 align="center">Dhruv Narang</h1>
 
-<h3 align="center">AI Engineer · I build AI products that solve real problems</h3>
+<h3 align="center">AI Engineer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FFDD00&center=true&vCenter=true&width=750&lines=LLM+Apps;RAG+Pipelines;AI+Agents;Full-Stack+Systems" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://dhruvnarang.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FFDD00?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/dhruvnarang608/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/dhruv608/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   <a href="https://auth.geeksforgeeks.org/user/dhruv608"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
@@ -20,20 +19,19 @@
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-- 🤖 Freelance **AI Engineer**: automations, agents and chatbots for businesses
-- 🧠 Working with LLM apps, RAG pipelines and full-stack systems
-- 🎓 Studying **Computer Science at IIT Patna**
-- 📍 Based in Bengaluru, India
-- 🌐 Portfolio: [dhruvnarang.vercel.app](https://dhruvnarang.vercel.app)
-- 📫 Reach me: [dhruvnarang608@gmail.com](mailto:dhruvnarang608@gmail.com)
+I'm an AI engineer. I build LLM apps, RAG pipelines and agents, and the full-stack systems around them. I also take freelance work building automations and chatbots for businesses.
+
+I study Computer Science at IIT Patna and I'm based in Bengaluru.
+
+Email: [dhruvnarang608@gmail.com](mailto:dhruvnarang608@gmail.com)
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
-**🤖 AI Engineering: what I work with**  
+**AI Engineering**  
 
 | Area | Skills |
 | --- | --- |
@@ -94,29 +92,21 @@
 
 ---
 
-## 📊 Stats
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=dhruv608&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=FFDD00&icon_color=FFDD00" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruv608&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=FFDD00" alt="Top languages"/>
 </p>
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/dhruv608?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhruv608&theme=github-compact&hide_border=true&bg_color=0D1117&color=C9D1D9&line=FFDD00&point=FFDD00" alt="Contribution graph"/>
-</p>
-
 ---
 
-## 🎓 Education
+## Education
 
 **Computer Science, Indian Institute of Technology (IIT) Patna**
 
 ---
 
 <p align="center">
-  Open to AI engineering and full-stack roles, freelance work and collaborations. Let's build something. 🤝
+  Open to AI engineering and full-stack roles, freelance work and collaborations.
 </p>
