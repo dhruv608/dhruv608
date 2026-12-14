@@ -1,7 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Dhruv Narang, AI Engineer">
-  <rect width="1200" height="300" rx="12" fill="#0D1117"/>
-  <text x="600" y="132" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#F0F6FC">Dhruv Narang</text>
-  <text x="600" y="184" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#FFDD00" letter-spacing="3">AI Engineer</text>
-  <rect x="560" y="207" width="80" height="3" rx="1.5" fill="#FFDD00"/>
-  <text x="600" y="248" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#8B949E">LLM Apps  ·  RAG  ·  AI Agents  ·  Full-Stack</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Dhruv Narang, AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1F2733"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#bg)" stroke="#3D4654" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="6" rx="3" fill="#FFDD00"/>
+  <text x="600" y="150" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="92" font-weight="800" fill="#FFFFFF">Dhruv Narang</text>
+  <text x="600" y="205" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFDD00" letter-spacing="6">AI ENGINEER</text>
+  <rect x="540" y="230" width="120" height="3" rx="1.5" fill="#FFDD00"/>
+  <text x="600" y="274" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#A9B4C2">LLM Apps  ·  RAG  ·  AI Agents  ·  Full-Stack</text>
 </svg>
