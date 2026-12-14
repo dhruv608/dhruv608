@@ -1,9 +1,5 @@
-<h1 align="center">Dhruv Narang</h1>
-
-<h3 align="center">AI Engineer</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FFDD00&center=true&vCenter=true&width=750&lines=LLM+Apps;RAG+Pipelines;AI+Agents;Full-Stack+Systems" alt="Typing SVG" />
+  <img src="assets/banner.svg" alt="Dhruv Narang, AI Engineer" width="100%"/>
 </p>
 
 <p align="center">
