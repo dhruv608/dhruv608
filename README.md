@@ -17,74 +17,36 @@
 
 ## About
 
-I'm an AI engineer. I build LLM apps, RAG pipelines and agents, and the full-stack systems around them. I also take freelance work building automations and chatbots for businesses.
+I'm an AI engineer. I build LLM-powered products end to end: the AI layer (RAG pipelines, agents, retrieval over vector and graph databases) and the backend and frontend around it.
+
+I work mostly in Python and FastAPI for AI services, and Node.js, Spring Boot and React for the rest. I also take freelance work building automations, agents and chatbots for businesses.
 
 I study Computer Science at IIT Patna and I'm based in Bengaluru.
 
-Email: [dhruvnarang608@gmail.com](mailto:dhruvnarang608@gmail.com)
+---
+
+## What I Work On
+
+- **LLM applications:** prompt design, embeddings and structured outputs
+- **RAG and Graph RAG:** retrieval over vector stores (Pinecone, pgvector) and knowledge graphs (Neo4j)
+- **AI agents:** multi-step agent workflows with LangGraph and LangChain
+- **Speech and media:** transcription pipelines with Whisper
+- **Backend systems:** REST APIs with FastAPI, Node.js and Spring Boot, with JWT auth
+- **Cloud:** AWS (Bedrock, S3), Docker and CI/CD
 
 ---
 
 ## Tech Stack
 
-**AI Engineering**  
-
-| Area | Skills |
+| | |
 | --- | --- |
-| **LLM Apps** | LLMs · Prompt Engineering · Embeddings · Structured Outputs · Whisper (speech-to-text) |
-| **RAG** | RAG pipelines · Graph RAG · Chunking & Retrieval · Vector Search |
-| **Agents** | AI Agents · Multi-step Workflows · Tool Use · LangGraph state machines |
-| **Frameworks** | LangChain · LangGraph |
-| **Models & Platforms** | AWS Bedrock · Hosted LLM APIs |
-| **AI Data Stores** | Pinecone (vector DB) · pgvector (Postgres) · Neo4j (graph DB) · Redis (caching) |
-| **ML Foundations** | Machine Learning · Deep Learning |
-
-![LLMs](https://img.shields.io/badge/LLMs-6C47FF?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6C47FF?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-6C47FF?style=flat-square)
-![Graph RAG](https://img.shields.io/badge/Graph_RAG-6C47FF?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents-6C47FF?style=flat-square)
-![Embeddings](https://img.shields.io/badge/Embeddings-6C47FF?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square)
-
-**Backend**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-**Cloud & DevOps**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+| **LLM & AI** | LLMs · Prompt Engineering · Embeddings · RAG · Graph RAG · AI Agents · Whisper · Machine Learning · Deep Learning |
+| **AI Frameworks** | LangChain · LangGraph · AWS Bedrock |
+| **Vector & Graph DBs** | Pinecone · pgvector · Neo4j |
+| **Backend** | Python · FastAPI · Pydantic · Node.js · Express · Java · Spring Boot · Hibernate · JWT |
+| **Frontend** | React · Next.js · TypeScript · Tailwind CSS |
+| **Databases** | PostgreSQL · MongoDB · MySQL · Redis · Prisma |
+| **Cloud & DevOps** | AWS · Docker · CI/CD · Git · Vercel |
 
 ---
 
