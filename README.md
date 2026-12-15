@@ -50,18 +50,6 @@ I study Computer Science at IIT Patna and I'm based in Bengaluru.
 
 ---
 
-## Contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhruv608/dhruv608/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhruv608/dhruv608/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/dhruv608/dhruv608/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
----
-
 ## GitHub Stats
 
 <p align="center">
